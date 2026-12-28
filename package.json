@@ -16,7 +16,7 @@
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "jsdom": "^31.0.1",
-    "sass": "^1.89.2"
+    "sass": "^2.3.0"
   },
   "jest": {
     "testEnvironment": "node"
